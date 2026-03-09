@@ -1,3 +1,6 @@
+/**
+ *
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 //Se crea la clase principal
 public class Principal {

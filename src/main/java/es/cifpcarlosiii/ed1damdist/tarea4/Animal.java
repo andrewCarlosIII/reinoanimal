@@ -1,9 +1,15 @@
+/**
+ * La clase animal es una clase donde se encuentran los metodos que definen a un animal en ella  gestionamos tambien el nombre del animal y tenemos los metodos Para sacar para mostrar el nombre del animal y el metodo del setNmobre para cambiar el nombre del animal
+ * @Andrés Miguel Martínez
+ * @versión 1.0
+ */
 package es.cifpcarlosiii.ed1damdist.tarea4;
 //declaración de la clase animal
 public class Animal {
 
     private String nombre;
 //describo los metodos que tiene la clase animal
+
     void comer() {
         System.out.println("Necesita comer diarimente para sobrevivir");
     }

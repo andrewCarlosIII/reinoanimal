@@ -1,3 +1,10 @@
+/**
+ * Esta clase crea un animal de tipo gato que hereda de la clase mamifero una serie de metodos como dormir y relacionar y los reescribe para darle los valores del animal Gato y añade el metodo maullar
+ * @Andrés Miguel Martínez
+ * Versión 1.0
+ */
+
+
 package es.cifpcarlosiii.ed1damdist.tarea4;
 // Declaración de la clase gato que hereda de la clase mamifero sus atributos
 public class Gato extends Mamifero {

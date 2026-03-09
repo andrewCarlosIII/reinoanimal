@@ -1,3 +1,9 @@
+/**
+ * La clase perro crea el objeto perro que hereda todos los metodos de la clase general Mamifero y reescribe los metodos dormir, relacionar y ademas añade los metodos dormir, ladrar y gruñir que son caracteristicos de el objeto perro
+ * @Andrés Miguel Martínez
+ * @Versión 1.0
+ */
+
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Perro extends Mamifero {
@@ -15,6 +21,12 @@ public class Perro extends Mamifero {
         System.out.println("Es un sonido ronco y sostenido");
     }
     // metodo reescrito de la clase principal animal
+
+    /**
+     * Este metodo reescribe el metodo void relacionar y el parametro Animal p
+     * @param p obtiene el nombre del objeto perro
+     * @return devuelve el metodo convertido a cadena de texto
+     */
     @Override
     void relacionar(Animal p) {
         System.out.println("Con el perro: " + p.getNombre());
